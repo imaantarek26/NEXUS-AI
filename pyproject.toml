@@ -1,0 +1,41 @@
+
+[project]
+name = "backend"
+version = "0.1.0"
+description = "NEXUS AI - Multi-Agent Business Operations Intelligence System"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ddgs>=9.16.1",
+    "fastapi>=0.165.0",
+    "jinja2>=3.1.6",
+    "langchain>=1.5.2",
+    "langchain-ollama>=1.2.0",
+    "langgraph>=1.2.24",
+    "langgraph-checkpoint-postgres>=3.2.1",
+    "pandas==2.3.3",
+    "psycopg[binary]>=3.3.9",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "reportlab>=5.1.2",
+    "sqlalchemy>=2.1.9",
+    "trafilatura>=2.4.0",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.scripts]
+nexus-ai = "app.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = "."
+module-name = "app"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+]

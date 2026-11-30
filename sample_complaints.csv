@@ -1,0 +1,11 @@
+complaint_id,category,description
+1,Late Delivery,Order arrived three days late
+2,Damaged Product,Product packaging was damaged
+3,Late Delivery,Delivery was delayed
+4,Poor Customer Service,Support did not respond
+5,Late Delivery,Order arrived after expected date
+6,Damaged Product,Item was broken on arrival
+7,Late Delivery,Shipment was delayed
+8,Poor Customer Service,Staff was unhelpful
+9,Late Delivery,Order arrived late
+10,Damaged Product,Product was damaged during shipping
